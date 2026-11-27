@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Friday Ledger — 25 Verified Black Friday Deals, 4 Stores, $4,270 Saved</title>
+<meta name="description" content="25 Black Friday and Cyber Monday deals checked price by price on 28 November 2026, with an honest verdict on each one: all-time low, strong price, or routine sale.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Black Friday &amp; Cyber Monday 2026</p>
+    <h1>The Friday Ledger</h1>
+    <p class="lede">Every deal below was checked price by price at the store named on its card. The verdict says plainly whether it is a real bargain or just a red sticker — and where the same product costs less at another store, the card says so.</p>
+    <ul class="stats">
+      <li><strong id="stat-deals">–</strong><span>deals checked</span></li>
+      <li><strong id="stat-stores">–</strong><span>stores compared</span></li>
+      <li><strong id="stat-saved">–</strong><span>total savings listed</span></li>
+      <li><strong id="stat-biggest">–</strong><span>biggest single cut · biggest %</span></li>
+    </ul>
+    <p class="checked-note">Prices checked <strong id="checked-day">28 Nov 2026</strong>. Prices can move; the store page is the final word.</p>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="controls-inner">
+    <label class="field field-grow">Search deals
+      <input type="search" id="search" placeholder="Try “airpods”, “TV” or “vacuum”" autocomplete="off">
+    </label>
+    <label class="field">Category
+      <select id="filter-category">
+        <option value="all">All categories</option>
+      </select>
+    </label>
+    <label class="field">Store
+      <select id="filter-store">
+        <option value="all">All stores</option>
+      </select>
+    </label>
+    <label class="field">Verdict
+      <select id="filter-verdict">
+        <option value="all">Any verdict</option>
+        <option value="new-low">All-time low</option>
+        <option value="strong">Strong price</option>
+        <option value="fair">Fair · routine sale</option>
+      </select>
+    </label>
+    <label class="field">Min. discount
+      <select id="filter-discount">
+        <option value="any">Any discount</option>
+        <option value="20">20% or more</option>
+        <option value="30">30% or more</option>
+        <option value="40">40% or more</option>
+        <option value="50">50% or more</option>
+      </select>
+    </label>
+    <label class="field">Sort by
+      <select id="sort">
+        <option value="savings">Biggest saving</option>
+        <option value="discount">Biggest discount %</option>
+        <option value="priceAsc">Lowest price</option>
+        <option value="priceDesc">Highest price</option>
+      </select>
+    </label>
+  </div>
+</div>
+
+<main>
+  <p class="result-line" id="result-count">25 deals</p>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>
+  <p>The Friday Ledger is an independent price check for shoppers. Store names belong to their owners; prices were read from the stores and the deal roundups named on each card on 28 November 2026. No prices are fetched from the web while this page runs — everything it shows is in its own files.</p>
+  <p>How the verdict works: ALL-TIME LOW means the deal trackers have never recorded a lower price; STRONG PRICE means a deep cut on a real list price; FAIR · ROUTINE SALE means the usual holiday price, worth knowing but not worth rushing for.</p>
+</footer>
+</body>
+</html>
